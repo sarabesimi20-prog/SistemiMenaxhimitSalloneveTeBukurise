@@ -2,11 +2,6 @@
 # RAPORTI TEKNIK 4
 ## Testimi, Siguria dhe Deployment – LUMIÈRE Beauty Studio
 
-**Studentja:** Sara Besimi  
-**Projekti:** Sistemi për Menaxhimin e Salloneve të Bukurisë  
-**Lënda:** Projekt / Praktikë Profesionale  
-**Raporti:** 4 – Testimi, Siguria dhe Deployment  
-**Statusi:** Version pothuajse final
 
 ---
 
