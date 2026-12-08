@@ -6,6 +6,7 @@
 - [Raporti Teknik 1](docs/raporti-teknik-1.md)
 - [Raporti Teknik 2](docs/raporti-teknik-2.md)
 - [Raporti Teknik 3](docs/raporti-teknik-3.md)
+- [Raporti Teknik 4](docs/raporti-teknik-4.md)
 
 
 
