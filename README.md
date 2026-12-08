@@ -287,7 +287,15 @@ Raporti dokumenton arkitekturën e Frontend-it, integrimin **Frontend–Backend�
 
 
 
+### Raporti Teknik 4 – Testimi, Siguria dhe Deployment
 
+Raporti Teknik 4 paraqet fazën e testimit dhe kontrollit të sistemit LUMIÈRE Beauty Studio. Në këtë fazë janë realizuar testime funksionale për verifikimin e funksioneve kryesore, si kyçja e administratorit, menaxhimi i klientëve, termineve, pagesave dhe raporteve.
+
+Gjithashtu, janë testuar mekanizmat e sigurisë, përfshirë mbrojtjen e faqeve administrative, autentikimin, CSRF token dhe validimin e të dhënave përmes API-së. Janë verifikuar edhe trajtimi i gabimeve dhe përgjigjet për kërkesat e pavlefshme. Gjatë testimit është identifikuar dhe korrigjuar një problem me lidhjen e faqes së cilësimeve.
+
+Testet e realizuara kanë rezultuar me sukses. Projekti funksionon në mjedisin lokal përmes XAMPP dhe aktualisht ndodhet në fazën përfundimtare të zhvillimit, me disa përmirësime të fundit para finalizimit.
+
+[Shiko Raportin Teknik 4](docs/raporti-teknik-4.md)
 
 
 
