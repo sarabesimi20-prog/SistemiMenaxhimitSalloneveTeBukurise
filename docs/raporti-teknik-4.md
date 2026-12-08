@@ -28,7 +28,6 @@ Testimi është realizuar në konfigurimin vijues:
 | Editori | Visual Studio Code |
 | Shfletuesi | Google Chrome |
 | Databaza e projektit | salloni_bukuris |
-| Adresa lokale | http://localhost/PROJEKT/ |
 
 # 3. Qëllimi i testimit
 
@@ -271,3 +270,7 @@ Gjatë realizimit të këtij raporti është kryer testimi funksional dhe i sigu
 Gjithashtu, është testuar API-ja e klientëve përmes kërkesave HTTP, validimit të të dhënave dhe mekanizmit CSRF. Janë identifikuar dhe korrigjuar gabimet e vërejtura gjatë testimit.
 
 Nga 22 testet e realizuara, të gjitha kanë përfunduar me rezultat PASS.
+
+## Gjendja aktuale e projektit
+
+Projekti LUMIÈRE Beauty Studio është në fazën përfundimtare të zhvillimit. Funksionalitetet kryesore janë realizuar dhe testuar me sukses. Aktualisht janë duke u bërë disa përmirësime dhe rregullime të fundit, kryesisht në aspektin vizual dhe të dizajnit, përpara finalizimit të plotë të sistemit.
