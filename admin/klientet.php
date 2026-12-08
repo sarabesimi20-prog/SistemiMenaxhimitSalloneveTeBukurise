@@ -1,5 +1,11 @@
-
 <?php
+session_start();
+
+if (empty($_SESSION['admin_id'])) {
+    header('Location: login.php');
+    exit;
+}
+
 require_once __DIR__ . '/../config/database.php';
 
 $message = '';
@@ -15,7 +21,6 @@ function h($value): string
 {
     return htmlspecialchars((string) $value, ENT_QUOTES, 'UTF-8');
 }
-
 try {
     if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $action = $_POST['action'] ?? '';

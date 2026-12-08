@@ -1,6 +1,13 @@
 
 <?php
+session_start();
+
+if (empty($_SESSION['admin_id'])) {
+    header('Location: login.php');
+    exit;
+}
 require_once __DIR__ . '/../config/database.php';
+
 function h($value): string { return htmlspecialchars((string)$value, ENT_QUOTES, 'UTF-8'); }
 $id = filter_input(INPUT_GET, 'id', FILTER_VALIDATE_INT);
 if (!$id || $id < 1) { header('Location: stafi.php'); exit; }

@@ -1,4 +1,10 @@
 <?php
+session_start();
+
+if (empty($_SESSION['admin_id'])) {
+    header('Location: login.php');
+    exit;
+}
 date_default_timezone_set('Europe/Belgrade');
 require_once __DIR__ . '/../config/database.php';
 

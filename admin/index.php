@@ -1,7 +1,10 @@
 
 <?php
 session_start();
-
+if (empty($_SESSION['admin_id'])) {
+    header('Location: login.php');
+    exit;
+}
 require_once __DIR__ . '/../config/database.php';
 
 $pageTitle = 'Dashboard';
@@ -431,7 +434,7 @@ function h($value): string
 
         <p class="sidebar-label">SISTEMI</p>
 
-        <a class="nav-link" href="settings.php">⚙ &nbsp; Cilësimet</a>
+        <a class="nav-link" href="cilesimet.php">⚙ &nbsp; Cilësimet</a>
         <a class="nav-link" href="login.php">⇥ &nbsp; Kyçu</a>
     </aside>
 

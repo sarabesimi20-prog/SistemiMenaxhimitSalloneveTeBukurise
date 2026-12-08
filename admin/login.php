@@ -63,8 +63,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $error = 'Email-i ose fjalëkalimi nuk është i saktë.';
 
         } catch (PDOException $e) {
-            $error = 'Gabimi i databazës: ' . $e->getMessage();
-        }
+    error_log($e->getMessage());
+    $error = 'Ndodhi një gabim gjatë kyçjes. Provo përsëri.';
+}
     }
 }
 
