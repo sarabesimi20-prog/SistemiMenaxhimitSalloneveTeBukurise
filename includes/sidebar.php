@@ -11,7 +11,7 @@ $sidebarLinks = [
     ['file' => 'shpenzimet.php',  'label' => 'Shpenzimet',  'icon' => '↗', 'group' => 'FINANCAT & MENAXHIMI'],
     ['file' => 'inventari.php',   'label' => 'Inventari',   'icon' => '▤', 'group' => 'FINANCAT & MENAXHIMI'],
     ['file' => 'raportet.php',    'label' => 'Raportet',    'icon' => '▥', 'group' => 'FINANCAT & MENAXHIMI'],
-    ['file' => 'settings.php',    'label' => 'Cilësimet',   'icon' => '⚙', 'group' => 'SISTEMI'],
+    ['file' => 'cilesimet.php',    'label' => 'Cilësimet',   'icon' => '⚙', 'group' => 'SISTEMI'],
     ['file' => 'login.php',       'label' => 'Kyçu',        'icon' => '⇥', 'group' => 'SISTEMI'],
 ];
 $activePage = $currentPage;

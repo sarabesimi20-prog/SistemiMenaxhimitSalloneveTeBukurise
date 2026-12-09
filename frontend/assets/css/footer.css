@@ -1,0 +1,191 @@
+
+/*footeri */
+
+.site-footer {
+    width: 100%;
+    background: #211A17;
+    color: #F5EFE8;
+    padding: 65px 7% 22px;
+    margin-top: 0;
+    box-sizing: border-box;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.site-footer * {
+    box-sizing: border-box;
+}
+
+.footer-content {
+    max-width: 1250px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 65px;
+    padding-bottom: 55px;
+}
+
+.footer-brand h2 {
+    margin: 0 0 5px;
+    color: #F5EFE8;
+    font-family: 'Italiana', serif;
+    font-size: 38px;
+    font-weight: 400;
+    letter-spacing: 4px;
+}
+
+.footer-brand p {
+    margin: 0 0 20px;
+    color: #C3A98D;
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+.footer-brand span {
+    display: block;
+    color: #BDAFA5;
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    font-style: italic;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.footer-links h3 {
+    margin: 5px 0 10px;
+    color: #C3A98D;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.footer-links a {
+    color: #D6C9BE;
+    font-size: 12px;
+    text-decoration: none;
+    transition: color .3s ease, transform .3s ease;
+}
+
+.footer-links a:hover {
+    color: #FFFFFF;
+    transform: translateX(4px);
+}
+
+.footer-bottom {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding-top: 22px;
+    border-top: 1px solid rgba(245, 239, 232, .15);
+    text-align: center;
+}
+
+.footer-bottom p {
+    margin: 0;
+    color: #B8A89D;
+    font-size: 10px;
+    letter-spacing: 1px;
+    line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+    .site-footer {
+        padding: 45px 7% 20px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px 25px;
+        padding-bottom: 35px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 15px;
+    }
+
+    .footer-brand h2 {
+        font-size: 32px;
+    }
+
+    .footer-links a {
+        font-size: 11px;
+    }
+
+    .footer-bottom p {
+        font-size: 9px;
+    }
+}
+/* LUMIÈRE - Cream Footer */
+.site-footer {
+    background-color: #F5EFE6 !important;
+    color: #5B4638 !important;
+    border-top: 1px solid #E8DCCB;
+}
+
+.site-footer h2,
+.site-footer h3,
+.site-footer h4,
+.site-footer p,
+.site-footer a,
+.site-footer span {
+    color: #5B4638 !important;
+}
+
+.site-footer a:hover {
+    color: #A68165 !important;
+}
+
+.footer-bottom {
+    border-top: 1px solid #E2D4C3;
+}
+/* Header action buttons */
+.site-header .header-actions {
+    display: flex !important;
+    align-items: center !important;
+    gap: 14px !important;
+    margin-left: 25px !important;
+    white-space: nowrap;
+}
+
+.site-header .header-actions a {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 15px !important;
+    border-radius: 4px !important;
+    font-family: 'DM Sans', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    text-decoration: none !important;
+}
+
+.site-header .header-actions .header-my-bookings {
+    color: #6B5545 !important;
+    background: transparent !important;
+    border: 1px solid #CDBBA8 !important;
+}
+
+.site-header .header-actions .header-my-bookings:hover {
+    background: #EDE3D7 !important;
+}
+
+.site-header .header-actions .header-booking {
+    color: #F5EFE6 !important;
+    background: #5B4638 !important;
+    border: 1px solid #5B4638 !important;
+}
+
+.site-header .header-actions .header-booking:hover {
+    background: #806550 !important;
+}

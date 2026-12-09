@@ -20,6 +20,14 @@ $pageTitle = $pageTitle ?? 'LUMIÈRE Beauty Studio';
 
     <link rel="stylesheet" href="assets/css/website.css">
     <link rel="stylesheet" href="assets/css/pages.css?v=2">
+    <link rel="stylesheet" href="assets/css/footer.css?v=2">
+    <?php if ($currentPage === 'booking.php'): ?>
+    <link rel="stylesheet" href="assets/css/booking.css">
+<?php endif; ?>
+
+<?php if ($currentPage === 'my-bookings.php'): ?>
+    <link rel="stylesheet" href="assets/css/my-bookings.css">
+<?php endif; ?>
 </head>
 
 <body>
@@ -68,10 +76,17 @@ $pageTitle = $pageTitle ?? 'LUMIÈRE Beauty Studio';
             Kontakti
         </a>
     </nav>
-<a href="my-bookings.php">Rezervimet e mia</a>
-    <a href="booking.php" class="header-booking">
-        REZERVO TERMIN <span>↗</span>
+<div class="header-actions">
+    <a href="my-bookings.php"
+       class="header-my-bookings <?= $currentPage === 'my-bookings.php' ? 'active' : '' ?>">
+        Terminet e mia
     </a>
+
+    <a href="booking.php"
+       class="header-booking <?= $currentPage === 'booking.php' ? 'active' : '' ?>">
+        Rezervo termin ↗
+    </a>
+</div>
 
     <button class="menu-toggle" id="menu-toggle"
             aria-label="Hap menynë"

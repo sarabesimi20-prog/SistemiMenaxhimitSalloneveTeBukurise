@@ -220,7 +220,7 @@ Gjatë testimit të sistemit është identifikuar një gabim në navigimin e pan
 Kodi fillestar:
 
 ```html
-<a class="nav-link" href="settings.php">⚙ &nbsp; Cilësimet</a>
+<a class="nav-link" href="cilesimet.php">⚙ &nbsp; Cilësimet</a>
 ```
 
 Kodi pas përmirësimit:

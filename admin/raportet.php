@@ -671,17 +671,23 @@ a {
 .layout {
     display: flex;
     min-height: 100vh;
+    align-items: flex-start;
 }
 
 /* sidebari */
 .sidebar {
+    position: sticky;
+    top: 0;
     width: 250px;
-    flex-shrink: 0;
+    min-width: 250px;
+    height: 100vh;
+    flex: 0 0 250px;
     padding: 30px 18px;
     background: #302820;
     color: #f8f3eb;
+    overflow-y: auto;
+    align-self: flex-start;
 }
-
 .brand {
     font: 27px Georgia, serif;
     letter-spacing: 4px;
@@ -698,6 +704,8 @@ a {
 .sidebar-label {
     margin: 40px 12px 12px;
     color: #b9a995;
+    display: flex;
+flex-direction: column;
     font-size: 10px;
     letter-spacing: 2px;
     text-transform: uppercase;
@@ -724,6 +732,11 @@ a {
     border-left: 3px solid #947c64;
     padding-left: 11px;
 }
+
+.logout-link {
+    margin-top: auto;
+}
+
 
 /* faqja e raportev */
 .main {
@@ -1537,8 +1550,8 @@ tbody tr:hover {
     <a class="nav-link active" href="raportet.php">▥ &nbsp; Raportet</a>
 
     <p class="sidebar-label">SISTEMI</p>
-    <a class="nav-link" href="cilësimet.php">⚙ &nbsp; Cilësimet</a>
-    <a class="nav-link" href="logout.php">⇥ &nbsp; Kyçu</a>
+    <a class="nav-link" href="cilesimet.php">⚙ &nbsp; Cilësimet</a>
+    <a class="nav-link logout-link" href="logout.php">⇥ &nbsp; Dil</a>
 </aside>
 
 <main class="main">

@@ -110,19 +110,26 @@ function h($value): string
             font-family: Arial, sans-serif;
         }
 
-        .dashboard {
-            display: flex;
-            min-height: 100vh;
-        }
+   .dashboard {
+    display: flex;
+    min-height: 100vh;
+}
 
-        /* SIDEBAR ORIGJINALE */
-        .sidebar {
-            width: 250px;
-            flex: 0 0 250px;
-            background: #302820;
-            color: #f8f3eb;
-            padding: 30px 18px;
-        }
+/* SIDEBAR */
+.sidebar {
+    width: 250px;
+    flex: 0 0 250px;
+    background: #302820;
+    color: #f8f3eb;
+    padding: 30px 18px;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    align-self: flex-start;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
 
         .brand {
             font-family: Georgia, serif;
@@ -162,6 +169,9 @@ function h($value): string
             background: #514438;
             color: #fff;
         }
+        .logout-link {
+    margin-top: auto;
+}
 
         .main-content {
             min-width: 0;
@@ -435,7 +445,7 @@ function h($value): string
         <p class="sidebar-label">SISTEMI</p>
 
         <a class="nav-link" href="cilesimet.php">⚙ &nbsp; Cilësimet</a>
-        <a class="nav-link" href="login.php">⇥ &nbsp; Kyçu</a>
+        <a class="nav-link logout-link" href="logout.php">⇥ &nbsp; Dil</a>
     </aside>
 
     <main class="main-content">

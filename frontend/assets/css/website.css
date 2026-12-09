@@ -865,3 +865,50 @@ img {
         scroll-behavior: auto !important;
     }
 }
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-left: 25px;
+    white-space: nowrap;
+}
+
+.header-actions a {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 11px 16px;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+/* Terminet e mia */
+.header-my-bookings {
+    color: #6B5545;
+    border: 1px solid #CDBBA8;
+    background: transparent;
+}
+
+.header-my-bookings:hover,
+.header-my-bookings.active {
+    background: #EDE3D7;
+    border-color: #A88B72;
+}
+
+/* Rezervo termin */
+.header-booking {
+    background: #5B4638;
+    color: #F5EFE6;
+    border: 1px solid #5B4638;
+}
+
+.header-booking:hover,
+.header-booking.active {
+    background: #806550;
+    border-color: #806550;
+}
+
+.header-booking span {
+    margin-left: 5px;
+}

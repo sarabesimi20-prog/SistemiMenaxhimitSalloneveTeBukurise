@@ -211,18 +211,25 @@ $orariMbylljes = substr((string) $settings['orari_mbylljes'], 0, 5);
             color: var(--text);
         }
 
-        .layout {
-            display: flex;
-            min-height: 100vh;
-        }
+       .layout {
+    display: flex;
+    min-height: 100vh;
+    align-items: flex-start;
+}
 
-        .sidebar {
-            width: 245px;
-            flex-shrink: 0;
-            background: var(--brown);
-            color: white;
-            padding: 30px 17px;
-        }
+.sidebar {
+    position: sticky;
+    top: 0;
+    width: 245px;
+    min-width: 245px;
+    height: 100vh;
+    flex: 0 0 245px;
+    background: var(--brown);
+    color: white;
+    padding: 30px 17px;
+    overflow-y: auto;
+    align-self: flex-start;
+}
 
         .brand {
             text-align: center;

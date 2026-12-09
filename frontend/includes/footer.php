@@ -1,5 +1,7 @@
+
 <footer class="site-footer">
     <div class="footer-content">
+
         <div class="footer-brand">
             <h2>LUMIÈRE</h2>
             <p>BEAUTY STUDIO</p>
@@ -19,6 +21,12 @@
             <a href="contact.php">Kontakti</a>
             <a href="booking.php">Rezervo termin</a>
         </div>
+
+        <div class="footer-links">
+            <h3>Administrata</h3>
+            <a href="../admin/login.php">Hyrja e administratorit</a>
+        </div>
+
     </div>
 
     <div class="footer-bottom">

@@ -247,17 +247,27 @@ try {
             color: inherit;
         }
 
-        .layout {
-            display: flex;
-            min-height: 100vh;
-        }
+      .layout {
+    display: flex;
+    min-height: 100vh;
+    align-items: flex-start;
+}
 
-        .sidebar {
+.layout > .sidebar {
     width: 250px;
-    flex-shrink: 0;
+    min-width: 250px;
+    flex: 0 0 250px;
     background: #302820;
     color: #f8f3eb;
     padding: 30px 18px;
+
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+    align-self: flex-start;
+        display: flex;
+    flex-direction: column;
 }
 
 .brand {
@@ -296,6 +306,9 @@ try {
 .nav-link:hover {
     background: #514438;
     color: #fff;
+}
+.logout-link {
+    margin-top: auto;
 }
 
         .main {
@@ -772,8 +785,8 @@ try {
 
     <p class="sidebar-label">SISTEMI</p>
 
-    <a class="nav-link" href="settings.php">⚙ &nbsp; Cilësimet</a>
-    <a class="nav-link" href="logout.php">⇥ &nbsp; Dil nga llogaria</a>
+    <a class="nav-link" href="cilesimet.php">⚙ &nbsp; Cilësimet</a>
+    <a class="nav-link logout-link" href="logout.php">⇥ &nbsp; Dil</a>
 </aside>
 
     <main class="main">

@@ -468,13 +468,21 @@ $totalAnuluar = (int) $pdo->query(
             min-height: 100vh;
         }
 
-        .sidebar {
-            width: 250px;
-            flex-shrink: 0;
-            padding: 30px 18px;
-            background: var(--espresso);
-            color: #f8f3eb;
-        }
+       .sidebar {
+    width: 250px;
+    min-width: 250px;
+    flex: 0 0 250px;
+    padding: 30px 18px;
+    background: var(--espresso);
+    color: #f8f3eb;
+
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    min-height: 100vh;
+    overflow-y: auto;
+    align-self: flex-start;
+}
 
         .brand {
             margin-bottom: 38px;
@@ -514,7 +522,9 @@ $totalAnuluar = (int) $pdo->query(
             background: var(--espresso-light);
             color: white;
         }
-
+        .logout-link {
+    margin-top: auto;
+        }
         .main {
             min-width: 0;
             flex: 1;
@@ -966,8 +976,8 @@ $totalAnuluar = (int) $pdo->query(
 
         <p class="nav-label">SISTEMI</p>
 
-        <a class="nav-link" href="settings.php">⚙ &nbsp; Cilësimet</a>
-        <a class="nav-link" href="login.php">⇥ &nbsp; Kyçu</a>
+        <a class="nav-link" href="cilesimet.php">⚙ &nbsp; Cilësimet</a>
+        <a class="nav-link logout-link" href="logout.php">⇥ &nbsp; Dil</a>
     </aside>
 
     <main class="main">

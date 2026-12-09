@@ -1,16 +1,23 @@
 
 /* LUMIÈRE BEAUTY STUDIO - Meny e unifikuar */
 
-.dashboard > .sidebar,
-.layout > .sidebar {
+.dashboard .sidebar,
+.layout .sidebar,
+body > .sidebar {
     width: 250px !important;
     min-width: 250px !important;
     flex: 0 0 250px !important;
     padding: 30px 18px !important;
     background: #302820 !important;
     color: #f8f3eb !important;
-    align-self: stretch;
-    min-height: 100vh;
+    position: sticky !important;
+    top: 0 !important;
+    height: 100vh !important;
+    min-height: 100vh !important;
+    overflow-y: auto !important;
+    align-self: flex-start !important;
+display: flex !important;
+flex-direction: column !important;
     border: 0 !important;
     border-radius: 0 !important;
     box-sizing: border-box !important;

@@ -575,15 +575,24 @@ a {
 .layout {
     display: flex;
     min-height: 100vh;
+    align-items: flex-start;
 }
 
 /* SIDEBAR */
 .sidebar {
+    position: sticky;
+    top: 0;
     width: 250px;
-    flex-shrink: 0;
+    min-width: 250px;
+    height: 100vh;
+    flex: 0 0 250px;
     padding: 30px 18px;
     background: var(--brown);
     color: #f8f3eb;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    align-self: flex-start;
 }
 
 .brand {
@@ -629,6 +638,10 @@ a {
 .nav-link.active {
     border-left: 3px solid var(--gold);
     padding-left: 11px;
+}
+
+.logout-link {
+    margin-top: auto;
 }
 
 /* FAQJA */
@@ -1240,9 +1253,8 @@ tbody tr:hover {
 
     <p class="sidebar-label">SISTEMI</p>
 
-    <a class="nav-link" href="cilësimet.php">⚙ &nbsp; Cilësimet</a>
-    <a class="nav-link" href="logout.php">⇥ &nbsp; Kyçu</a>
-
+    <a class="nav-link" href="cilesimet.php">⚙ &nbsp; Cilësimet</a>
+    <a class="nav-link logout-link" href="logout.php">⇥ &nbsp; Dil</a>
 </aside>
 
 <main class="main">

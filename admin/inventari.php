@@ -702,15 +702,22 @@ a {
 .layout {
     display: flex;
     min-height: 100vh;
+    align-items: flex-start;
 }
 
 /* SIDEBAR — STILI I DASHBOARD-IT */
 .sidebar {
+    position: sticky;
+    top: 0;
     width: 250px;
-    flex-shrink: 0;
+    min-width: 250px;
+    height: 100vh;
+    flex: 0 0 250px;
     padding: 30px 18px;
     background: #302820;
     color: #f8f3eb;
+    overflow-y: auto;
+    align-self: flex-start;
 }
 
 .brand {
@@ -734,6 +741,10 @@ a {
     font-size: 10px;
     letter-spacing: 2px;
     text-transform: uppercase;
+}
+
+.logout-link {
+    margin-top: auto;
 }
 
 .nav-link {
@@ -1851,8 +1862,10 @@ tbody tr:hover {
     <a class="nav-link" href="raportet.php">▥ &nbsp; Raportet</a>
 
     <p class="sidebar-label">SISTEMI</p>
-    <a class="nav-link" href="cilësimet.php">⚙ &nbsp; Cilësimet</a>
-    <a class="nav-link" href="logout.php">⇥ &nbsp; Kyçu</a>
+    <a class="nav-link" href="cilesimet.php">⚙ &nbsp; Cilësimet</a>
+    <a class="nav-link logout-link" href="logout.php">
+    <span class="nav-icon">⇥</span> Dil
+</a>
 </aside>
 
 <main class="main">

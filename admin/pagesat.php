@@ -502,16 +502,20 @@ $csrfToken = $_SESSION['csrf_pagesat'];
             min-height: 100vh;
         }
 
-        .sidebar {
-            position: fixed;
-            inset: 0 auto 0 0;
-            width: 243px;
-            padding: 25px 17px;
-            background: var(--sidebar);
-            color: #fffaf3;
-            overflow-y: auto;
-            z-index: 20;
-        }
+      .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 250px;
+    height: 100vh;
+    padding: 30px 18px;
+    background: var(--sidebar);
+    color: #fffaf3;
+    display: flex;
+flex-direction: column;
+    overflow-y: auto;
+    z-index: 20;
+}
 
         .brand {
             text-align: center;
@@ -537,22 +541,29 @@ $csrfToken = $_SESSION['csrf_pagesat'];
             letter-spacing: 2px;
         }
 
-        .nav-link {
-            display: flex;
-            align-items: center;
-            gap: 11px;
-            padding: 13px 12px;
-            margin-bottom: 4px;
-            border-radius: 8px;
-            font-size: 12px;
-            font-weight: 600;
-            transition: background .2s;
-        }
+       .nav-link {
+    display: block;
+    margin: 5px 0;
+    padding: 13px 14px;
+    border-radius: 8px;
+    color: #eee5da;
+    text-decoration: none;
+    font-size: 13px;
+}
 
-        .nav-link:hover,
-        .nav-link.active {
-            background: var(--sidebar-soft);
-        }
+.nav-link.active,
+.nav-link:hover {
+    background: #514438;
+    color: #fff;
+}
+
+.nav-link.active {
+    border-left: 3px solid var(--gold);
+    padding-left: 11px;
+}
+.logout-link {
+    margin-top: auto;
+}
 
         .nav-icon {
             width: 16px;
@@ -561,10 +572,10 @@ $csrfToken = $_SESSION['csrf_pagesat'];
         }
 
         .main {
-            margin-left: 243px;
-            padding: 31px 34px 24px;
-            min-width: 0;
-        }
+    margin-left: 250px;
+    padding: 31px 34px 24px;
+    min-width: 0;
+}
 
         .topbar {
             display: flex;
@@ -1154,12 +1165,12 @@ $csrfToken = $_SESSION['csrf_pagesat'];
         </a>
 
         <div class="nav-label">SISTEMI</div>
-        <a class="nav-link" href="cilësimet.php">
+        <a class="nav-link" href="cilesimet.php">
             <span class="nav-icon">⚙</span> Cilësimet
         </a>
-        <a class="nav-link" href="logout.php">
-            <span class="nav-icon">⇥</span> Kyçu
-        </a>
+       <a class="nav-link logout-link" href="logout.php">
+    <span class="nav-icon">⇥</span> Dil
+</a>
     </aside>
 
     <main class="main">
