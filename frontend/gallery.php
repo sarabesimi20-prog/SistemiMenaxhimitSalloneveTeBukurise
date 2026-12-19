@@ -133,7 +133,7 @@ $categoryContent = [
 
                 'poster' => 'https://images.pexels.com/photos/14615063/pexels-photo-14615063.jpeg?auto=compress&cs=tinysrgb&w=1100',
 
-                'src' => 'https://videos.pexels.com/video-files/4800212/4800212-hd_3840_2160_30fps.mp4',
+                'src' => 'assets/videos/floket-1.mp4' ,
 
                 'page' => 'https://www.pexels.com/video/woman-getting-her-hair-blow-dried-4800212/',
 
@@ -147,7 +147,7 @@ $categoryContent = [
 
                 'poster' => 'https://images.pexels.com/photos/20238659/pexels-photo-20238659.jpeg?auto=compress&cs=tinysrgb&w=1100',
 
-                'src' => 'https://videos.pexels.com/video-files/7392662/7392662-hd_1920_1080_30fps.mp4',
+                'src' => 'assets/videos/floket-2.mp4',
 
                 'page' => 'https://www.pexels.com/video/woman-having-hair-dyed-on-a-salon-7392662/',
 
@@ -204,7 +204,7 @@ $categoryContent = [
 
                 'poster' => 'https://images.pexels.com/photos/6135681/pexels-photo-6135681.jpeg?auto=compress&cs=tinysrgb&w=1100',
 
-                'src' => 'https://videos.pexels.com/video-files/7754436/7754436-hd_1080_1920_30fps.mp4',
+                'src' => 'assets/videos/thonjte-1.mp4',
 
                 'page' => 'https://www.pexels.com/video/a-nail-technician-working-on-a-client-7754436/',
 
@@ -218,7 +218,7 @@ $categoryContent = [
 
                 'poster' => 'https://images.pexels.com/photos/34930100/pexels-photo-34930100.jpeg?auto=compress&cs=tinysrgb&w=1100',
 
-                'src' => 'https://videos.pexels.com/video-files/4802704/4802704-hd_1920_1080_30fps.mp4',
+                'src' => 'assets/videos/thonjte-2.mp4',
 
                 'page' => 'https://www.pexels.com/video/video-of-person-applying-nail-polish-4802704/',
 
@@ -275,7 +275,7 @@ $categoryContent = [
 
                 'poster' => 'https://images.pexels.com/photos/34930117/pexels-photo-34930117.jpeg?auto=compress&cs=tinysrgb&w=1100',
 
-                'src' => 'https://videos.pexels.com/video-files/4855961/4855961-hd_1920_1080_30fps.mp4',
+                'src' => 'assets/videos/pedikyr-1.mp4',
 
                 'page' => 'https://www.pexels.com/video/a-person-having-a-pedicure-4855961/',
 
@@ -289,7 +289,7 @@ $categoryContent = [
 
                 'poster' => 'https://images.pexels.com/photos/17056221/pexels-photo-17056221.jpeg?auto=compress&cs=tinysrgb&w=1100',
 
-                'src' => 'https://videos.pexels.com/video-files/4855849/4855849-hd_1080_1920_30fps.mp4',
+                'src' => 'assets/videos/pedikyr-2.mp4',
 
                 'page' => 'https://www.pexels.com/video/a-person-having-a-pedicure-4855849/',
 
@@ -346,7 +346,7 @@ $categoryContent = [
 
                 'poster' => 'https://images.pexels.com/photos/33580449/pexels-photo-33580449.jpeg?auto=compress&cs=tinysrgb&w=1100',
 
-                'src' => 'https://videos.pexels.com/video-files/7290136/7290136-hd_2160_3840_25fps.mp4',
+                'src' => 'assets/videos/grim-1.mp4',
 
                 'page' => 'https://www.pexels.com/video/video-of-a-person-applying-makeup-7290136/',
 
@@ -360,7 +360,7 @@ $categoryContent = [
 
                 'poster' => 'https://images.pexels.com/photos/33607399/pexels-photo-33607399.jpeg?auto=compress&cs=tinysrgb&w=1100',
 
-                'src' => 'https://videos.pexels.com/video-files/7987960/7987960-hd_1920_1080_50fps.mp4',
+                'src' => 'assets/videos/grim-2.mp4',
 
                 'page' => 'https://www.pexels.com/video/close-up-video-of-a-person-applying-makeup-on-a-woman-7987960/',
 
@@ -414,7 +414,7 @@ $categoryContent = [
                 'title' => 'Brow detail',
                 'note' => 'Detaje të kujdesit dhe formësimit të vetullave.',
                 'poster' => 'https://images.pexels.com/photos/33607399/pexels-photo-33607399.jpeg?auto=compress&cs=tinysrgb&w=1100',
-                'src' => 'https://videos.pexels.com/video-files/6652123/6652123-hd_2160_4096_25fps.mp4',
+                'src' => 'assets/videos/vetulla-1.mp4',
                 'page' => 'https://www.pexels.com/video/person-applying-makeup-on-a-woman-6652123/',
                 'credit' => 'cottonbro studio'
             ],
@@ -1252,8 +1252,8 @@ body.g-lightbox-open {
                 </p>
 
                 <h1>
-                    See the craft.<br>
-                    Feel the <em>detail.</em>
+                    Shih punimin..<br>
+                    Ndjeje <em>detaj.</em>
                 </h1>
 
                 <p>
@@ -1298,10 +1298,9 @@ body.g-lightbox-open {
                     aria-label="Video ilustruese e stilimit të flokëve"
                 >
 
-                    <source
-                        src="https://videos.pexels.com/video-files/4800212/4800212-hd_3840_2160_30fps.mp4"
-                        type="video/mp4"
-                    >
+                   <source
+                     src="https://videos.pexels.com/video-files/854468/854468-hd_1920_1080_25fps.mp4"
+                      type="video/mp4">
 
                 </video>
 

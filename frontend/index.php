@@ -35,7 +35,7 @@ require_once __DIR__ . '/includes/header.php';
     font-weight:400;
 }
 
-/* HERO — ruajmë konceptin që të pëlqeu */
+/* HERO —  */
 
 .lm-hero {
     min-height:730px;
@@ -138,7 +138,6 @@ require_once __DIR__ . '/includes/header.php';
     justify-content:space-between;
 }
 
-/* INTRODUCTION — tipografi editoriale */
 
 .lm-editorial {
     padding:140px 10% 125px;
@@ -202,7 +201,7 @@ require_once __DIR__ . '/includes/header.php';
     white-space:nowrap;
 }
 
-/* SERVICES — një imazh dhe listë, jo kartela */
+/* SERVICES — */
 
 .lm-services {
     padding:100px 8%;
@@ -306,7 +305,7 @@ require_once __DIR__ . '/includes/header.php';
 
 .lm-service-arrow { color:var(--rose);font-size:20px; }
 
-/* SPACE — fotografi panoramike */
+/* SPACE —  */
 
 .lm-space {
     position:relative;
@@ -610,8 +609,8 @@ require_once __DIR__ . '/includes/header.php';
             </p>
 
             <h1>
-                The art of<br>
-                <em>feeling beautiful.</em>
+                Arti i të<br>
+                <em>ndjerit e bukur.</em>
             </h1>
 
             <p class="lm-hero-description">
@@ -650,9 +649,9 @@ require_once __DIR__ . '/includes/header.php';
         <div class="lm-editorial-content">
 
             <h2>
-                Beauty is not just
-                <em>what you see.</em>
-                It is how you feel.
+                Bukuria nuk është vetëm 
+                <em>ajo që sheh.</em>
+                Është mënyra se si ndihesh.
             </h2>
 
             <div class="lm-editorial-bottom">
@@ -684,8 +683,8 @@ require_once __DIR__ . '/includes/header.php';
                 <p class="lm-label">A CURATED BEAUTY EXPERIENCE</p>
 
                 <h2>
-                    Find your<br>
-                    <em>own ritual.</em>
+                    Gjej ritualin<br>
+                    <em>tënd.</em>
                 </h2>
             </div>
 
@@ -726,7 +725,7 @@ require_once __DIR__ . '/includes/header.php';
                     <span class="lm-service-number">01</span>
 
                     <div>
-                        <h3>Skin care</h3>
+                        <h3>Kujdesi për lëkurën</h3>
                         <p>Kujdes dhe trajtime për fytyrën.</p>
                     </div>
 
@@ -740,7 +739,7 @@ require_once __DIR__ . '/includes/header.php';
                     <span class="lm-service-number">02</span>
 
                     <div>
-                        <h3>Nail artistry</h3>
+                        <h3>Arti i thonjve</h3>
                         <p>Manikyr, pedikyr dhe kujdes profesional.</p>
                     </div>
 
@@ -754,7 +753,7 @@ require_once __DIR__ . '/includes/header.php';
                     <span class="lm-service-number">03</span>
 
                     <div>
-                        <h3>Make-up</h3>
+                        <h3>Grim Profesional</h3>
                         <p>Stil dhe bukuri për momentet e veçanta.</p>
                     </div>
 
@@ -768,7 +767,7 @@ require_once __DIR__ . '/includes/header.php';
                     <span class="lm-service-number">04</span>
 
                     <div>
-                        <h3>Beauty treatments</h3>
+                        <h3>Tretmane bukurie</h3>
                         <p>Momente të dedikuara për kujdesin personal.</p>
                     </div>
 
@@ -804,8 +803,8 @@ require_once __DIR__ . '/includes/header.php';
             <p class="lm-label">THE LUMIÈRE SPACE</p>
 
             <h2>
-                A place to pause.
-                <em>A space to glow.</em>
+                Një vend për t'u ndalur.
+                <em>Një hapësirë ​​për të shkëlqyer.</em>
             </h2>
 
             <p>
@@ -835,7 +834,7 @@ require_once __DIR__ . '/includes/header.php';
             >
 
             <div class="lm-team-note">
-                The art is in the details.
+                Arti qëndron te detajet.
             </div>
 
         </div>
@@ -848,8 +847,9 @@ require_once __DIR__ . '/includes/header.php';
             </p>
 
             <h2>
-                Beauty is an art.
-                <em>Meet the artists.</em>
+                Bukuria është art.
+
+                <em>Njihuni me artistët.</em>
             </h2>
 
             <p>
@@ -876,8 +876,8 @@ require_once __DIR__ . '/includes/header.php';
                 <p class="lm-label">A VISUAL JOURNAL</p>
 
                 <h2>
-                    Moments of
-                    <em>beauty.</em>
+                    Momente të
+                    <em>bukurisë.</em>
                 </h2>
             </div>
 
@@ -896,7 +896,7 @@ require_once __DIR__ . '/includes/header.php';
                     alt="Beauty atmosphere"
                     loading="lazy"
                 >
-                <span class="lm-gallery-caption">THE EXPERIENCE</span>
+                <span class="lm-gallery-caption">PËRVOJA</span>
             </div>
 
             <div class="lm-gallery-item">
@@ -905,7 +905,7 @@ require_once __DIR__ . '/includes/header.php';
                     alt="Nail artistry"
                     loading="lazy"
                 >
-                <span class="lm-gallery-caption">THE DETAILS</span>
+                <span class="lm-gallery-caption">DETAJET</span>
             </div>
 
             <div class="lm-gallery-item">
@@ -914,7 +914,7 @@ require_once __DIR__ . '/includes/header.php';
                     alt="Beauty inspiration"
                     loading="lazy"
                 >
-                <span class="lm-gallery-caption">THE ARTISTRY</span>
+                <span class="lm-gallery-caption">ARTISTIKA</span>
             </div>
 
             <div class="lm-gallery-item">
@@ -923,7 +923,7 @@ require_once __DIR__ . '/includes/header.php';
                     alt="Beauty editorial"
                     loading="lazy"
                 >
-                <span class="lm-gallery-caption">THE BEAUTY</span>
+                <span class="lm-gallery-caption">BUKURIA</span>
             </div>
 
         </div>
@@ -934,11 +934,11 @@ require_once __DIR__ . '/includes/header.php';
     <!-- FINAL BOOKING -->
     <section class="lm-finale">
 
-        <p class="lm-label">YOUR MOMENT STARTS HERE</p>
+        <p class="lm-label">MOMENTI YT FILLON KËTU</p>
 
         <h2>
-            Make time for<br>
-            <em>yourself.</em>
+            Gjej kohë për<br>
+            <em>veten.</em>
         </h2>
 
         <p>
